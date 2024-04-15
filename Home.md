@@ -69,8 +69,21 @@
 
 ### Muis/Trackpad
 
-### JavaScript (volledig)
-Doet alles het nog? Werk het menu goed? Kun je formulieren nog wel gebuiken?
+### JavaScript (volledig) (Jesse)
+Hoe kan ik dit testen: Via de inspect settings in Chrome kun je JavaScript uitzetten.
 
-### Content/Ad blockers
-Onderzoek wat er gebeurt als content en/of ad blockers aan staan.
+**Problemen:**
+- Het dropdown menu van de header werkt niet meer.
+- De 3 puntjes in het menu werkt niet meer.
+
+Voor de rest lijkt alles wel te werken.
+
+**Oplossingen:**
+- Er is door die dropdown geen werkende navigatie. Eventueel een pagina waar je de opties nogsteeds kan zien maar dan dus apart op een pagina.
+- Het zelfde geldt eigenlijk voor de 3 puntjes in het menu. Als JavaScript uit zet link dan naar een aparte pagina.
+
+### Content/Ad blockers (Jesse)
+Hoe kan ik dit testen: Installeer een ad blocker.
+
+**Problemen:**
+- Ik ervaar geen problemen.
