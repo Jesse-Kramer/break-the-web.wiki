@@ -70,6 +70,7 @@
 ### Muis/Trackpad
 
 ### JavaScript (volledig)
+Doet alles het nog? Werk het menu goed? Kun je formulieren nog wel gebuiken?
 
 ### Content/Ad blockers
-
+Onderzoek wat er gebeurt als content en/of ad blockers aan staan.
