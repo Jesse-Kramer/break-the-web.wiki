@@ -9,9 +9,25 @@
 
 ### Muis/Trackpad
 
-### JavaScript (volledig)
+### JavaScript (volledig) (Jesse)
+Hoe kan ik dit testen: Via de inspect settings in Chrome kun je JavaScript uitzetten.
 
-### Content/Ad blockers
+**Problemen:**
+- Header werkt niet
+- Images laden niet
+- Eigenlijk alles werkt niet
+
+**Oplossingen:**
+- Reddit draait voor een heel groot deel op JavaScript. Hierdoor zie je nu dat dit gewoon niet werkt. Ze hadden de website via Progressive Enhancement moeten bouwen.
+
+### Content/Ad blockers (Jesse)
+Hoe kan ik dit testen: Installeer een ad blocker en content blocker.
+
+**Problemen:**
+- Ik ervaar eigenlijk geen problemen, naast dat de advertenties weg zijn.
+
+**Oplossingen:**
+- x
 
 ## Medium
 ### Performance test & Internet snelheid
@@ -24,9 +40,25 @@
 
 ### Muis/Trackpad
 
-### JavaScript (volledig)
+### JavaScript (volledig) (Jesse)
+Hoe kan ik dit testen: Via de inspect settings in Chrome kun je JavaScript uitzetten.
 
-### Content/Ad blockers
+**Problemen:**
+- De buttons "Get started" & "Start reading" werken niet.
+- Alle micro-interacties zoals liken, saven etc. werken niet.
+
+**Oplossingen:**
+- Leuk dat de buttons normaal een popup effect geven maar laat dit eerst werken met normale HTML/css en voeg daarna JavaScript toe als de gebruiker dit aan heeft staan.
+- Micro-interacties hadden ook PE gemaakt moeten worden.
+
+### Content/Ad blockers (Jesse)
+Hoe kan ik dit testen: Installeer een ad blocker.
+
+**Problemen:**
+-  Ik ervaar geen problemen.
+
+**Oplossingen:**
+- x
 
 ## Nos.nl
 ### Performance test & Internet snelheid
@@ -83,7 +115,10 @@ Voor de rest lijkt alles wel te werken.
 - Het zelfde geldt eigenlijk voor de 3 puntjes in het menu. Als JavaScript uit zet link dan naar een aparte pagina.
 
 ### Content/Ad blockers (Jesse)
-Hoe kan ik dit testen: Installeer een ad blocker.
+Hoe kan ik dit testen: Installeer een ad blocker en content blocker
 
 **Problemen:**
 - Ik ervaar geen problemen.
+
+**Oplossingen:**
+- x
