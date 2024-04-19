@@ -5,7 +5,6 @@ Hoe kan ik dit testen: Via de inspect settings in Chrome kun je JavaScript uitze
 **Problemen:**
 - Header werkt niet
 - Images laden niet
-- Eigenlijk alles werkt niet
 
 **Oplossingen:**
 - Reddit draait voor een heel groot deel op JavaScript. Hierdoor zie je nu dat dit gewoon niet werkt. Ze hadden de website via Progressive Enhancement moeten bouwen.
