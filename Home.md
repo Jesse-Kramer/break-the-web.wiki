@@ -1,14 +1,4 @@
 ## Reddit.com
-### Performance test & Internet snelheid
-
-### Afbeeldingen
-
-### Custom fonts/Icon fonts
-
-### Kleur & kleurenblindheid
-
-### Muis/Trackpad
-
 ### JavaScript (volledig) (Jesse)
 Hoe kan ik dit testen: Via de inspect settings in Chrome kun je JavaScript uitzetten.
 
@@ -30,16 +20,6 @@ Hoe kan ik dit testen: Installeer een ad blocker en content blocker.
 - x
 
 ## Medium
-### Performance test & Internet snelheid
-
-### Afbeeldingen
-
-### Custom fonts/Icon fonts
-
-### Kleur & kleurenblindheid
-
-### Muis/Trackpad
-
 ### JavaScript (volledig) (Jesse)
 Hoe kan ik dit testen: Via de inspect settings in Chrome kun je JavaScript uitzetten.
 
@@ -92,14 +72,6 @@ Hoe kan ik dit testen: Installeer een ad blocker.
 #### Kansen en Diagnostiek:
 - Veel van dezelfde punten als desktop, zoals het verminderen van ongebruikte JavaScript en het verminderen afbeeldingen.
 - Mobiel heeft wel hogere waarden voor laadtijden en blokkeringstijden, wat kan worden verbeterd door de algemene prestatieproblemen aan te pakken.
-
-### Afbeeldingen
-
-### Custom fonts/Icon fonts
-
-### Kleur & kleurenblindheid
-
-### Muis/Trackpad
 
 ### JavaScript (volledig) (Jesse)
 Hoe kan ik dit testen: Via de inspect settings in Chrome kun je JavaScript uitzetten.
